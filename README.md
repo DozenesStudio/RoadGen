@@ -210,6 +210,11 @@ https://www.gnu.org/licenses/agpl-3.0.html
 - 在 RoadGen 自身加载、映射、生成道路与装饰的范围内使用这些资产不受限制；
 - 如果你希望在其他项目中使用本项目 `.schem` 模板，请先联系作者获取书面授权。
 
+本项目正交相机/正交投影部分参考或衍生自 OrthoCamera（MIT License）。
+原项目地址：https://github.com/DimasKama/OrthoCamera
+Copyright (c) ...
+完整 MIT 许可文本见 THIRD_PARTY_LICENSES.md / LICENSES/OrthoCamera-MIT.txt。
+
 第三方内容（包括 Minecraft、Fabric Loader、Fabric API 及其他依赖）分别遵循其原有许可；本项目不包含 Mojang 的专有代码或资源。
 
 ---
